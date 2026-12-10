@@ -1,0 +1,46 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    display: grid;
+    place-content: center;
+    min-height: 100vh;
+}
+
+h1{
+    font-size: 23px;
+    font-weight: 700;
+    color: #20213B;
+}
+
+span{
+    font-size: 13px;
+    font-weight: 400;
+    color:#666666;
+    
+}
+label{
+    font-size: 13px;
+    font-weight: 600;
+    color:#20213B;
+}
+
+input{
+     font-size: 16px;
+    font-weight: 400;
+    color:#20213B;
+    border: none;
+    outline: none;
+}
+
+svg{
+    
+    margin-top: 10px;
+}
+
+#pword-section{
+    border: 1px solid;
+    display: inline-block;
+}
